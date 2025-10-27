@@ -1,0 +1,56 @@
+/* App.css */
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.App-header {
+  background-color: #00412E;
+  padding: 20px;
+  color: white;
+}
+
+.App-header h1 {
+  margin: 0 0 20px 0;
+  font-size: 2rem;
+}
+
+.nav-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-tabs button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #495057;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nav-tabs button.active {
+  background-color: #007bff;
+}
+
+.nav-tabs button:hover:not(.active) {
+  background-color: #6c757d;
+}
+
+.App-main {
+  padding: 20px;
+  min-height: calc(100vh - 200px); /* Perkiraan tinggi header+footer */
+}
+
+.App-footer {
+  background-color: #343a40;
+  color: white;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
